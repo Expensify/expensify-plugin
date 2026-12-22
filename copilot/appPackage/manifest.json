@@ -1,0 +1,55 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+    "manifestVersion": "devPreview",
+    "version": "1.0.0",
+    "id": "${{TEAMS_APP_ID}}",
+    "developer": {
+        "name": "Expensify",
+        "websiteUrl": "https://expensify.com",
+        "privacyUrl": "https://www.expensify.com/privacy",
+        "termsOfUseUrl": "https://www.expensify.com/terms"
+    },
+    "name": {
+        "short": "${{APP_DISPLAY_NAME}}",
+        "full": "${{APP_DISPLAY_NAME}}"
+    },
+    "description": {
+        "short": "Analyze spending and run expense reports in your Expensify account.",
+        "full": "Connect Copilot to your Expensify account to analyze spending, run expense reports, and get plain-English summaries of your team's financial data."
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "accentColor": "#4A90D9",
+    "agentSkills": [
+        {
+            "folder": "./skills/approval-queue"
+        },
+        {
+            "folder": "./skills/find-report"
+        },
+        {
+            "folder": "./skills/flux-analysis"
+        },
+        {
+            "folder": "./skills/spend-brief"
+        }
+    ],
+    "agentConnectors": [
+        {
+            "id": "expensify",
+            "displayName": "${{APP_DISPLAY_NAME}}",
+            "description": "Search and analyze your Expensify expenses, reports, and spending",
+            "toolSource": {
+                "remoteMcpServer": {
+                    "mcpServerUrl": "${{MCP_BASE_URL}}/mcp",
+                    "authorization": {
+                        "type": "OAuthPluginVault",
+                        "referenceId": "${{MCP_DA_AUTH_ID_EXPENSIFY}}"
+                    }
+                }
+            }
+        }
+    ]
+}

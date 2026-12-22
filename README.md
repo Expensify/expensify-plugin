@@ -1,6 +1,10 @@
 # Expensify AI Plugin
 
-This repository contains Expensify integrations for AI platforms. It currently supports Claude; support for additional platforms will be added here over time.
+This repository contains Expensify integrations for AI platforms. It currently supports Claude and Microsoft 365 Copilot; support for additional platforms will be added here over time.
+
+## Microsoft 365 Copilot
+
+The Copilot plugin package is in [`copilot/`](copilot/). See its README for how to build and test it.
 
 ## Claude
 
