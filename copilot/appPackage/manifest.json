@@ -5,7 +5,7 @@
     "id": "${{TEAMS_APP_ID}}",
     "developer": {
         "name": "Expensify",
-        "websiteUrl": "https://expensify.com",
+        "websiteUrl": "https://www.expensify.com",
         "privacyUrl": "https://www.expensify.com/privacy",
         "termsOfUseUrl": "https://www.expensify.com/terms"
     },
